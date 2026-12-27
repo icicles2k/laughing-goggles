@@ -1,0 +1,25 @@
+{
+  "name": "fu",
+  "version": "2.0.0",
+  "description": "Official moderation bot for Football Server.",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "dependencies": {
+    "@sapphire/framework": "^6.0.0",
+    "discord.js": "^14.29.0",
+    "ioredis": "^6.2.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
